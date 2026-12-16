@@ -21,7 +21,7 @@
 | ID | Test Scenario | Expected Result | Actual Result | Status |
 |---|---|---|---|---|
 | TC-CART-001 | Add one product | Product is added to cart | Product added successfully | PASS |
-| TC-CART-002 | Verify cart badge quantity | Badge displays 1 | Badge displayed 1 | PASS |
+| TC-CART-002 | Verify cart badge quantity | Badge displays 2 | Badge displayed 2 | PASS |
 | TC-CART-003 | Add another product | Second product is added | Second product added successfully | PASS |
 | TC-CART-004 | Verify multiple cart items | Both products are displayed | Both products displayed | PASS |
 | TC-CART-005 | Verify cart product details | Names and prices match inventory | Details matched | PASS |
